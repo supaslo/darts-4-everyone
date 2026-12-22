@@ -59,6 +59,7 @@ $success = isset($_GET['success']);
         <p><a href="https://www.leagueleader.net/sharedreport.php?operatorid=1872&code=745a87aa-383e-4e28-b128-da421c88cc42" target="_blank" rel="noopener noreferrer">PP1226 Park Pub Tuesday Doubles Schedule</a></p>
         <p><a href="https://www.leagueleader.net/sharedreport.php?operatorid=1872&code=cbd4b118-af8f-4277-bf44-a53208f2fd99" target="_blank" rel="noopener noreferrer">PP1226 Park Pub Tuesday Doubles Stats</a></p>
         <p><a href="https://www.leagueleader.net/sharedreport.php?operatorid=1872&code=834c5a27-f542-4432-8cff-c9672e891b50" target="_blank" rel="noopener noreferrer">HW1206 Hollywood Monday Singles Schedule</a></p>
+        <p><a href="https://www.leagueleader.net/sharedreport.php?operatorid=1872&code=330bcb56-6f29-4900-804e-e1034d460746" target="_blank" rel="noopener noreferrer">HW1206 Hollywood Monday Singles Stats</a></p>
       </section>
       <?php if ($success): ?>
         <section>
