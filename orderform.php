@@ -5,7 +5,7 @@ require_once __DIR__ . '/config.php';
 
 $pdo = get_db();
 //$leagues = $pdo->query('SELECT id, name FROM leagues WHERE is_active = 1 ORDER BY name')->fetchAll();
-$leagues = $pdo->query('SELECT id, name FROM leagues WHERE is_active = 1  AND is_full = 0 ORDER BY name ASC')->fetchAll();
+$orders = $pdo->query('SELECT contact_name FROM orders ORDER BY contact_name ASC')->fetchAll();
 // CSRF token for the form.
 if (empty($_SESSION['csrf_token'])) {
     $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
@@ -46,8 +46,8 @@ $selectedLeague = (int) ($old['league_id'] ?? ($_GET['league'] ?? 0));
         <a href="index.html" data-page="home">Home</a>
         <a href="leagues.php" data-page="leagues">Leagues</a>
         <a href="signupform.php" data-page="signupform">Sign Up</a>
-        <a href="about.html" data-page="about">About</a>
         <a href="orderform.php" data-page="shirts">Shirts</a>
+        <a href="about.html" data-page="about">About</a>
         <a href="contact.html" data-page="contact">Contact Us</a>
       </nav>
     </header>
@@ -62,6 +62,18 @@ $selectedLeague = (int) ($old['league_id'] ?? ($_GET['league'] ?? 0));
         <article class="panel accent-panel">
           <p>Back</p>
           <img src="assets/back.jpg" alt="Back side of shirt">
+        </article>
+        <article class="panel accent-panel">
+          <h3>Ordered so far:</h3>
+          <?php if (!empty($orders)): ?>
+              <article class="card">
+                <?php foreach ($orders as $order): ?>
+                  <ul>
+                    <li><?= htmlspecialchars($order['contact_name'], ENT_QUOTES, 'UTF-8') ?></li>
+                  </ul>
+                <?php endforeach; ?>
+              </article>
+          <?php endif; ?>
         </article>
       </section>
       <section class="content-grid" aria-label="Highlights">

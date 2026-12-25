@@ -45,8 +45,8 @@ $success = isset($_GET['success']);
         <a href="index.html" data-page="home">Home</a>
         <a href="leagues.php" data-page="leagues">Leagues</a>
         <a href="signupform.php" data-page="signupform">Sign Up</a>
-        <a href="about.html" data-page="about">About</a>
         <a href="orderform.php" data-page="shirts">Shirts</a>
+        <a href="about.html" data-page="about">About</a>
         <a href="contact.html" data-page="contact">Contact Us</a>
       </nav>
     </header>
