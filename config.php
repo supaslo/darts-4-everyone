@@ -49,6 +49,21 @@ function get_db(): PDO
         ) ENGINE=InnoDB
     ');
 
+    $pdo->exec('
+        CREATE TABLE IF NOT EXISTS orders (
+            id INT AUTO_INCREMENT PRIMARY KEY,
+            size VARCHAR(100) NOT NULL,
+            collar VARCHAR(100) NOT NULL,
+            pocket VARCHAR(100) NOT NULL,
+            front_name VARCHAR(20) NOT NULL,
+            back_name VARCHAR(150) NOT NULL,
+            contact_name VARCHAR(100) DEFAULT NULL,
+            contact_email VARCHAR(100) DEFAULT NULL,
+            contact_phone VARCHAR(100) DEFAULT NULL,
+            created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+        ) ENGINE=InnoDB
+    ');
+
     // Seed a few sample leagues if the table is empty.
     $count = (int) $pdo->query('SELECT COUNT(*) FROM leagues')->fetchColumn();
     if ($count === 0) {
