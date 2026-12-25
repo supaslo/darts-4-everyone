@@ -8,6 +8,8 @@
     "signup-form": "signupform",
     "about": "about",
     "contact": "contact",
+    "orderform": "orderform",
+    "order-form": "order-form",
   };
 
   function resolvePageKey(pathname) {
