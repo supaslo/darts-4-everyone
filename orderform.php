@@ -47,7 +47,7 @@ $selectedLeague = (int) ($old['league_id'] ?? ($_GET['league'] ?? 0));
         <a href="leagues.php" data-page="leagues">Leagues</a>
         <a href="signupform.php" data-page="signupform">Sign Up</a>
         <a href="about.html" data-page="about">About</a>
-        <a href="orderform.php" data-page="shirts" aria-current="page">Shirts</a>
+        <a href="orderform.php" data-page="orderform">Shirts</a>
         <a href="contact.html" data-page="contact">Contact Us</a>
       </nav>
     </header>
