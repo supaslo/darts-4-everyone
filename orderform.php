@@ -53,6 +53,17 @@ $selectedLeague = (int) ($old['league_id'] ?? ($_GET['league'] ?? 0));
     </header>
 
     <main id="main-content" tabindex="-1">
+      <section class="grid-two">
+        <article class="panel">
+          <p>Front</p>
+          <img src="assets/front.jpg" alt="Front side of shirt">
+        </article>
+
+        <article class="panel accent-panel">
+          <p>Back</p>
+          <img src="assets/back.jpg" alt="Back side of shirt">
+        </article>
+      </section>
       <section class="content-grid" aria-label="Highlights">
         <?php if (!empty($errors)): ?>
           <div class="alert alert-error">
