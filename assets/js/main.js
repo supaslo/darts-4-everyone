@@ -3,13 +3,12 @@
     "index": "home",
     "": "home",
     "leagues": "leagues",
-    "signup": "signupform",
     "signupform": "signupform",
-    "signup-form": "signupform",
     "about": "about",
     "contact": "contact",
-    "shirts": "shirts",
+    "orderform": "shirts",
   };
+  // url without extension/data-page name
 
   function resolvePageKey(pathname) {
     // Strip any extension so this still matches if the host serves
